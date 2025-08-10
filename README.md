@@ -42,6 +42,5 @@ The architecture is designed to run over a local area network. A master node coo
 - Use `/predict` API endpoint to send input data and get predictions.
 
 ## Contributors
-
-[@AmishiDesai04](https://github.com/AmishiDesai04), [@chahelgupta](https://github.com/chahelgupta), [@vpratham](https://github.com/vpratham)
+[@chahelgupta](https://github.com/chahelgupta), [@AmishiDesai04](https://github.com/AmishiDesai04), [@vpratham](https://github.com/vpratham)
 
